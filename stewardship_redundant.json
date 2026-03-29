@@ -1,0 +1,30 @@
+{
+    "hook": "order-select",
+    "hookInstance": "56789",
+    "context": {
+        "patientId": "smart-123"
+    },
+    "prefetch": {
+        "medications": {
+            "resourceType": "Bundle",
+            "entry": [
+                {
+                    "resource": {
+                        "resourceType": "MedicationRequest",
+                        "medicationCodeableConcept": {
+                            "text": "Meropenem 500mg IV"
+                        }
+                    }
+                },
+                {
+                    "resource": {
+                        "resourceType": "MedicationRequest",
+                        "medicationCodeableConcept": {
+                            "text": "Piperacillin/Tazobactam 4.5g IV"
+                        }
+                    }
+                }
+            ]
+        }
+    }
+}

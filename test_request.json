@@ -1,0 +1,19 @@
+{
+    "hook": "patient-view",
+    "hookInstance": "12345",
+    "context": {
+        "patientId": "smart-123"
+    },
+    "prefetch": {
+        "patient": {
+            "resourceType": "Patient",
+            "name": [
+                {
+                    "given": [
+                        "John"
+                    ]
+                }
+            ]
+        }
+    }
+}

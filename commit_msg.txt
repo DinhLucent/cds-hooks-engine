@@ -1,0 +1,8 @@
+feat(cds): Add VTE Prophylaxis clinical rule
+
+Implement the VTE Prophylaxis service to detect missing DVT
+prophylaxis medications in active MedicationRequest bundles.
+Check for Heparin, Enoxaparin, and others. Update verification
+and unit tests for both missing and present payload scenarios.
+
+Co-Authored-By: Claude <noreply@anthropic.com>
